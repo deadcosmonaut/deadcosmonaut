@@ -1,4 +1,10 @@
-## Hi there 👋
+<p align="center">
+  <a href="#" ><img src="https://media.giphy.com/media/6mtKI6PlnqZ8Omjh3m/giphy.gif" width="150" /></a>
+  <a href="#" ><img src="https://media.giphy.com/media/6mtKI6PlnqZ8Omjh3m/giphy.gif" width="150" /></a>
+  <a href="#" ><img src="https://media.giphy.com/media/6mtKI6PlnqZ8Omjh3m/giphy.gif" width="150" /></a>
+  <a href="#" ><img src="https://media.giphy.com/media/6mtKI6PlnqZ8Omjh3m/giphy.gif" width="150" /></a>
+  <a href="#" ><img src="https://media.giphy.com/media/6mtKI6PlnqZ8Omjh3m/giphy.gif" width="150" /></a>
+</p>
 
 <!--
 **deadcosmonaut/deadcosmonaut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
